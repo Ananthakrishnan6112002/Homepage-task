@@ -75,7 +75,7 @@ function ItemLink({ children }) {
       />
      <div className="
       relative bg-black w-full overflow-hidden
-      h-[586  px] sm:h-[500px] md:h-[900px] lg:h-[1350px] xl:h-[1530px]   /* desktop height unchanged */
+      h-[600px] sm:h-[500px] md:h-[900px] lg:h-[1350px] xl:h-[1530px]   /* desktop height unchanged */
     ">
       {/* BACKGROUND IMAGE (stays full bleed) */}
       <img
