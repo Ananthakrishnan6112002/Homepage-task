@@ -52,7 +52,7 @@ const Solutions = forwardRef((props, ref) => {
         </div>
 
         {/* Content */}
-        <div className="mt-[20px] grid grid-cols-1 2xl:pl-6 lg:grid-cols-12 gap-[28px]">
+        <div className="mt-[20px] grid grid-cols-1 2xl:pl-6 lg:grid-cols-12 gap-[0px] md:gap-[28px]">
           {/* Left image */}
           <div className="lg:col-span-6">
             <div className="w-full aspect-[4/5] sm:aspect-[4/3.2] md:aspect-[4/3] lg:aspect-[2/2.5] overflow-hidden">
@@ -67,7 +67,7 @@ const Solutions = forwardRef((props, ref) => {
           {/* Right column */}
           <div className="lg:col-span-6 md:ml-8 flex flex-col mt-10 sm:mt-16 lg:mt-32">
             {/* Card */}
-            <div className="rounded-none p-[18px] md:ml-10 lg:ml-0 md:p-[22px] justify-center flex lg:justify-start">
+            <div className="rounded-none p-[10px] md:ml-10 lg:ml-0 md:p-[22px] justify-center flex lg:justify-start">
               <div className="flex items-start gap-3">
                 <ArrowRight className="shrink-0 size-8" />
                 <div>
@@ -80,7 +80,7 @@ const Solutions = forwardRef((props, ref) => {
 
                   <button
                     type="button"
-                    className="mt-[16px] sm:ml-10 ml-0 lg:ml-0 inline-flex items-center justify-center rounded-full
+                    className="mt-[16px] sm:ml-9  xs:ml-8  md:ml-14 lg:ml-0 inline-flex items-center justify-center rounded-full
                       hover:bg-gradient-to-r hover:from-[#00E5FF] hover:to-[#00FF94]
                       hover:text-black bg-black text-white text-[14px] tracking-wide font-[500]
                       h-[58px] sm:h-[64px] md:h-[70px] px-[36px] sm:px-[44px] md:px-[52px]
@@ -102,7 +102,7 @@ const Solutions = forwardRef((props, ref) => {
                   className={`flex items-center justify-center lg:justify-start w-full select-none
                     lg:px-[24px] lg:pl-[30px] cursor-pointer h-[64px] pr-5 lg:pr-0 
                     text-gray-600 uppercase tracking-[0.02em]
-                    md:text-[30px] text-[26px] leading-[28px] font-[400]
+                    md:text-[30px] sm:text-[26px]  text-[20px] leading-[28px] font-[400]
                     border-b border-black/10
                     transition ${
                       active === key ? "font-[700] text-black" : "text-black/90"

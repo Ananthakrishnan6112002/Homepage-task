@@ -159,9 +159,7 @@ const Navbar = ({ scrollToSolutions }) => {
             MAKE AN ENQUIRY
           </a>
           {/* Decorative lines */}
-          <div className="mt-6">
-            <img src="./images/lines.png" className="h-8 w-auto opacity-70" alt="" />
-          </div>
+         
         </div>
       </div>
     </header>

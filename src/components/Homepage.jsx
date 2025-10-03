@@ -205,17 +205,17 @@ function ItemLink({ children }) {
   viewport={{ once: true , amount: 0.2 }}
   variants={divVariants}
 >
-    <section className="w-full bg-black text-white py-[100px] md:py-[280px] flex flex-col items-center justify-center text-center ">
+    <section className="w-full bg-black px-7 md:px-1 text-white py-[100px] md:py-[280px] flex flex-col items-center justify-center text-center ">
       {/* Overline */}
       <div className="flex items-center justify-center gap-[6px] mb-[18px]">
-        <span className="text-[12px] leading-none text-white/70">↘︎</span>
-        <span className="uppercase tracking-[0.32em] text-[11px] leading-[12px] text-white/70">
-          Our Network
-        </span>
+          <span className="text-[12px] leading-none text-white/70">↘︎</span>
+          <span className="uppercase tracking-[0.32em] text-[11px] leading-[12px] text-white/70">
+            Our Network
+          </span>
       </div>
 
       {/* Heading */}
-      <h2 className="text-[28px] md:text-[38px] leading-[48px] font-[400] max-w-[800px]">
+      <h2 className="sm:text-[28px] text-[20px] md:text-[38px] leading-[35px] md:leading-[48px] font-[400] max-w-[800px]">
         Designed with the latest technology for{" "}
         <span className="font-[700]">
           performance, flexibility and high capacity.
@@ -251,7 +251,7 @@ function ItemLink({ children }) {
       </div>
     </section></motion.div>
        <section className="w-full bg-white text-black py-[48px] sm:py-[60px] md:py-[72px] lg:py-[120px]">
-  <div className="mx-auto max-w-[1220px] px-[16px] sm:px-[20px] md:px-[46px]  lg:px-[32px] xl:px-[2px]">
+  <div className="mx-auto max-w-[1220px] px-[20px] sm:px-[20px] md:px-[46px]  lg:px-[32px] xl:px-[2px]">
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-[28px] sm:gap-[32px] lg:gap-[40px] items-start">
       {/* LEFT: Image */}
       <div className="lg:col-span-7 flex justify-center ">
@@ -522,65 +522,92 @@ function ItemLink({ children }) {
       </div>
 
       {/* RIGHT – columns */}
-      <div className="lg:col-span-6 mt-10 md:pl-24 lg:pl-8 lg:mt-0">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-[20px] sm:gap-[24px] md:gap-[28px]">
-          
-          {/* CONTACT US */}
-          <div className="md:col-span-7 text-center md:text-left">
-            <p className="uppercase text-white/40 text-[11px] sm:text-[11px] tracking-[0.2em]">Contact us</p>
-            <p className="mt-[8px] sm:mt-[10px] text-[16px] sm:text-[18px] leading-[24px] sm:leading-[28px]">Optinet UK Limited</p>
+     <div className="lg:col-span-6 mt-10 md:pl-24 lg:pl-8 lg:mt-0">
+  <div className="grid grid-cols-1 md:grid-cols-12 gap-[16px] sm:gap-[20px] md:gap-[28px]">
+    {/* CONTACT US */}
+    <div className="md:col-span-7 text-center md:text-left px-4 sm:px-0">
+      <p className="uppercase text-white/40 text-[10px] sm:text-[11px] tracking-[0.14em] sm:tracking-[0.2em]">
+        Contact us
+      </p>
 
-            <p className="mt-[16px] text-[12px] sm:text-[17px] uppercase  text-white/70">
-              Head Office
-            </p>
-            <p className="mt-[6px] text-[15px] sm:text-[18px] leading-[24px] text-white/90">
-              Floor 37<br />One Canada Square<br />London E14 5AA
-            </p>
+      <p className="mt-[6px] sm:mt-[10px] text-[15px] sm:text-[18px] leading-[22px] sm:leading-[28px]">
+        Optinet UK Limited
+      </p>
 
-            <p className="mt-[16px] text-[11px] sm:text-[18px] uppercase tracking-[0.16em] text-white/70">
-              Southend
-            </p>
-            <p className="mt-[6px] text-[15px] sm:text-[17px] leading-[24px] lg:leading-[27px] text-white/90">
-              Skyline Plaza<br />Victoria Avenue<br />Southend<br />Essex SS2 6BB
-            </p>
+      <p className="mt-[12px] sm:mt-[16px] text-[11px] sm:text-[17px] uppercase text-white/70">
+        Head Office
+      </p>
+      <p className="mt-[6px] text-[14px] sm:text-[18px] leading-[22px] sm:leading-[28px] text-white/90 break-words">
+        Floor 37<br />One Canada Square<br />London E14 5AA
+      </p>
 
-            <a
-              href="#"
-              className="mt-[16px] sm:pt-[30px] inline-block text-[10px] sm:text-[12px] font-[800] xl:ml-10  tracking-[0.18em]
-                         uppercase text-white/80 hover:text-white"
-            >
-              Get directions
-            </a>
-          </div>
+      <p className="mt-[12px] sm:mt-[16px] text-[10px] sm:text-[18px] uppercase tracking-[0.12em] sm:tracking-[0.16em] text-white/70">
+        Southend
+      </p>
+      <p className="mt-[6px] text-[14px] sm:text-[17px] leading-[22px] lg:leading-[27px] text-white/90 break-words">
+        Skyline Plaza<br />Victoria Avenue<br />Southend<br />Essex SS2 6BB
+      </p>
 
-          {/* BUSINESS LINKS */}
-          <div className="md:col-span-5 text-center md:text-left">
-            <p className="uppercase text-white/40 text-[10px] sm:text-[10px] tracking-[0.2em]">Business</p>
-            <ul className="mt-[8px] uppercase sm:mt-[10px] space-y-[6px] tracking-wider sm:space-y-[8px]">
-              <li><a href="#" className="text-[14px] sm:text-[15px] text-white hover:text-white/90">About us</a></li>
-              <li><a href="#" className="text-[14px] sm:text-[15px] text-white hover:text-white/90">Careers</a></li>
-              <li><a href="#" className="text-[14px] sm:text-[15px] text-white hover:text-white/90">Partners</a></li>
-              <li><a href="#" className="text-[14px] sm:text-[15px] text-white hover:text-white/90">Privacy Policy</a></li>
-            </ul>
-          </div>
-        </div>
+      <a
+        href="#"
+        className="mt-[14px] sm:pt-[30px] inline-block text-[10px] sm:text-[12px] font-[800] tracking-[0.14em] sm:tracking-[0.18em]
+                   uppercase text-white/80 hover:text-white"
+      >
+        Get directions
+      </a>
+    </div>
 
-        {/* Phone & Email */}
-        <div className="mt-[40px] sm:mt-[50px] md:mt-[60px] lg:mt-[80px] space-y-[20px] md:text-center sm:space-y-[26px] text-center lg:text-left">
-          <div>
-            <p className="uppercase text-white/50 text-[10px] sm:text-[11px] tracking-[0.24em]">Phone</p>
-            <p className="mt-[4px] sm:mt-[6px] text-[16px] sm:text-[18px] md:text-[20px] leading-[24px] sm:leading-[28px]">
-              +44 020 3319 3701
-            </p>
-          </div>
-          <div>
-            <p className="uppercase text-white/50 text-[10px] sm:text-[11px] tracking-[0.24em]">Email</p>
-            <p className="mt-[4px] sm:mt-[6px] text-[16px] sm:text-[18px] md:text-[20px] leading-[24px] sm:leading-[28px]">
-              info@optinet.co.uk
-            </p>
-          </div>
-        </div>
-      </div>
+    {/* BUSINESS LINKS */}
+    <div className="md:col-span-5 text-center md:text-left px-4 sm:px-0">
+      <p className="uppercase text-white/40 text-[10px] sm:text-[10px] tracking-[0.14em] sm:tracking-[0.2em]">
+        Business
+      </p>
+      <ul className="mt-[6px] sm:mt-[10px] uppercase space-y-[6px] sm:space-y-[8px] tracking-wide sm:tracking-wider">
+        <li>
+          <a href="#" className="text-[13px] sm:text-[15px] text-white hover:text-white/90">
+            About us
+          </a>
+        </li>
+        <li>
+          <a href="#" className="text-[13px] sm:text-[15px] text-white hover:text-white/90">
+            Careers
+          </a>
+        </li>
+        <li>
+          <a href="#" className="text-[13px] sm:text-[15px] text-white hover:text-white/90">
+            Partners
+          </a>
+        </li>
+        <li>
+          <a href="#" className="text-[13px] sm:text-[15px] text-white hover:text-white/90">
+            Privacy Policy
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  {/* Phone & Email */}
+  <div className="mt-[32px] sm:mt-[50px] md:mt-[60px] lg:mt-[80px] space-y-[18px] sm:space-y-[26px] text-center md:text-center lg:text-left px-4 sm:px-0">
+    <div>
+      <p className="uppercase text-white/50 text-[10px] sm:text-[11px] tracking-[0.2em] sm:tracking-[0.24em]">
+        Phone
+      </p>
+      <p className="mt-[4px] sm:mt-[6px] text-[15px] sm:text-[18px] md:text-[20px] leading-[22px] sm:leading-[28px] break-words">
+        +44 020 3319 3701
+      </p>
+    </div>
+    <div>
+      <p className="uppercase text-white/50 text-[10px] sm:text-[11px] tracking-[0.2em] sm:tracking-[0.24em]">
+        Email
+      </p>
+      <p className="mt-[4px] sm:mt-[6px] text-[15px] sm:text-[18px] md:text-[20px] leading-[22px] sm:leading-[28px] break-words">
+        info@optinet.co.uk
+      </p>
+    </div>
+  </div>
+</div>
+
     </div>
   </div>
   </motion.div>
