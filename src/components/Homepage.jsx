@@ -19,52 +19,9 @@ const divVariants = {
   }
 };
 
-  function Label({ children }) {
-  return (
-    <p className="uppercase text-white/70 text-[11px] leading-[12px] tracking-[0.28em]">
-      {children}
-    </p>
-  );
-}
-
-function SmallLabel({ children }) {
-  return (
-    <p className="uppercase text-white/50 text-[11px] leading-[12px] tracking-[0.24em]">
-      {children}
-    </p>
-  );
-}
-
-function Address({ children }) {
-  return <p className="mt-[6px] text-[17px] leading-[26px] text-white/90">{children}</p>;
-}
-
-function ItemLink({ children }) {
-  return (
-    <li>
-      <a href="#" className="text-[16px] leading-[26px] text-white hover:text-white/90">
-        {children}
-      </a>
-    </li>
-  );
-}
-  function ListRow({ text, last = false }) {
-  return (
-    <a
-      href="#"
-      className={`flex items-center justify-center lg:justify-start w-full select-none
-                  lg:px-[24px] lg:pl-[30px]  h-[64px]
-                  text-gray-800 uppercase tracking-[0.02em]
-                 md:text-[30px] text-[26px] leading-[28px] font-[400]
-                   border-b border-black/10`}
-    >
-      {text}
-    </a>
-  );
-}
- const scrollToSolutions = () => {
-    solutionsRef.current?.scrollIntoView({ behavior: "smooth" });
-  };
+  const scrollToSolutions = () => {
+      solutionsRef.current?.scrollIntoView({ behavior: "smooth" });
+    };
   return (
     <div className="overflow-hidden" >
 

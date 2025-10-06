@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 const Solutions = forwardRef((props, ref) => {
   const [active, setActive] = useState("Connectivity");
 
-  // Data for each solution
+
   const solutions = {
     Connectivity: {
       title: "Connectivity",
@@ -64,9 +64,8 @@ const Solutions = forwardRef((props, ref) => {
             </div>
           </div>
 
-          {/* Right column */}
           <div className="lg:col-span-6 md:ml-8 flex flex-col mt-10 sm:mt-16 lg:mt-32">
-            {/* Card */}
+    
             <div className="rounded-none p-[10px] md:ml-10 lg:ml-0 md:p-[22px] justify-center flex lg:justify-start">
               <div className="flex items-start gap-3">
                 <ArrowRight className="shrink-0 size-8" />
